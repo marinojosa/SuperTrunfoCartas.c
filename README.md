@@ -1,0 +1,1 @@
+# SuperTrunfoCartas.c
